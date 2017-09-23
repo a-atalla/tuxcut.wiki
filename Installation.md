@@ -1,5 +1,3 @@
-# Installation instruction Goes here
-
 Download the suitable package for your linux distribution from [here](https://github.com/a-atalla/tuxcut/releases)
 
 ## Fedora
